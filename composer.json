@@ -1,0 +1,38 @@
+{
+    "name": "estuardoquan/laravel-ecommerce-checkout",
+    "description": "Checkout for estuardoquan/laravel-ecommerce orders: address, card, payment gateways, 3-D Secure, Inertia page stubs",
+    "type": "library",
+    "require": {
+        "php": "^8.3",
+        "estuardoquan/laravel-ecommerce": "dev-main",
+        "inertiajs/inertia-laravel": "^3.1"
+    },
+    "require-dev": {
+        "laravel/framework": "^13.0",
+        "orchestra/testbench": "^11.1"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/estuardoquan/laravel-ecommerce"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "EQ\\Laravel\\Ecommerce\\Checkout\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EQ\\Laravel\\Ecommerce\\Checkout\\Tests\\": "tests/",
+            "App\\Models\\": "tests/Fixtures/App/Models/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "EQ\\Laravel\\Ecommerce\\Checkout\\CheckoutServiceProvider"
+            ]
+        }
+    }
+}
